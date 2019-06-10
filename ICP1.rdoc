@@ -1,24 +1,6 @@
 = ICP1 Wiki Report
-== Introduction	
-ICP Lab 1
-== Objectives	
-* Install WebStorm
-* Create GitHub Account
-* Create repository in remote Github
-* Clone repository to local machine
-* Create two directories for Source and Documentation
-* Create html document with paragraphs, headings, unordered list, orderedlist, at least two div & span elements
-* Link to YouTube video with play\pause feature
-* CSS: add notifications icon, image, and recently opened tabs below search bar to html page provided
-== Approaches/Methods	
-* Used WebStorm to create html file, save image files, preview in Chrome, and commit and push to GitHub
-== Workflow	
-* Team members collaborated on assignment completion
-== Datasets	
-* html and css files provided by instructor for CSS task
-== Parameters
-* Links to image files in HTML task open the image location in a new tab	
-== Evaluation & Discussion	
-* There was some confusion over whether individual code could be submitted instead of group code that was later clarified.
-== Conclusion	
-* Tasks completed successfully
+In this programming exercise we were to install WebStorm, create a GitHub Account, create a repository in remote Github for the ICP, clone the repository to local machine, and create two directories for Source and Documentation. We completed these tasks and saved print screens as we completed them.
+
+Then we were to create an html document with paragraphs, headings, an unordered list, an orderedlist, at least two div & span elements and a link to a YouTube video with play\pause features. We completed the html document using the print screens from above and an embedded YouTube video using an <iframe> tag.
+
+For the CSS task we added an icon, image and recently opened tabs to the html page provided.
