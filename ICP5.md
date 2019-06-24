@@ -8,16 +8,18 @@
 # Approaches/Methods
 * We set up an account with Four Square to obtain the necessary client ID and client secret to send with the API request
 * Then it was a matter of parsing the response values and pushing them to a the venueList array. 
-"for(i = 0; i < 5; i++){
+for(i = 0; i < 5; i++){
    $scope.venueList.push({name: data.response.venues[i].name, id: data.response.venues[i].id, location: 
    data.response.venues[i].location});
-}"
+}
 * Later we used Angular JS to display the names of the restaurants and ng-click and ng-show to show\hide the address of the restaurant when the user clicks the restaurant name in the search results list.
-"<li ng-repeat="venue in venueList" style="font-size: x-large; color: #5e5e5e; text-align: center; list-style: none">
+
+li ng-repeat="venue in venueList" style="font-size: x-large; color: #5e5e5e; text-align: center; list-style: none">
    <a href="" ng-click="display=!display">{{venue.name}}</a>
    <p ng-show="display">Address: {{venue.location.address}}, {{venue.location.city}}, {{venue.location.state}} 
       {{venue.location.postalCode}}</p>
-</li>"
+/li>
+
 * For the Yandex API we also created an account to obtain a client key
 * We hard coded a few languages in a datalist field in the html file
 # Workflow
